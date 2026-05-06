@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(New-Item -ItemType Directory -Force -Path \"D:\\\\Car Bottles Tracking\\\\app\\\\src\\\\main\\\\java\\\\com\\\\carbottles\\\\tracking\")",
+      "Bash(Out-Null)",
+      "Bash(New-Item -ItemType Directory -Force -Path \"D:\\\\Car Bottles Tracking\\\\app\\\\src\\\\main\\\\res\\\\layout\")",
+      "Bash(New-Item -ItemType Directory -Force -Path \"D:\\\\Car Bottles Tracking\\\\app\\\\src\\\\main\\\\res\\\\values\")",
+      "Bash(New-Item -ItemType Directory -Force -Path \"D:\\\\Car Bottles Tracking\\\\app\\\\src\\\\main\\\\assets\")",
+      "Bash(New-Item -ItemType Directory -Force -Path \"D:\\\\Car Bottles Tracking\\\\gradle\\\\wrapper\")",
+      "PowerShell(New-Item *)"
+    ]
+  }
+}

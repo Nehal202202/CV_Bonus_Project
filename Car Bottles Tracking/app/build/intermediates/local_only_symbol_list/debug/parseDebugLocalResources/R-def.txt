@@ -1,0 +1,19 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color bottle_color
+color car_color
+color fallen_color
+color white
+drawable badge_background
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+id btnReset
+id overlayView
+id tvCounter
+id tvModelStatus
+id viewFinder
+layout activity_main
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name

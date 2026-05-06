@@ -1,0 +1,369 @@
+-- Merging decision tree log ---
+manifest
+ADDED from D:\Car Bottles Tracking\app\src\main\AndroidManifest.xml:2:1-26:12
+INJECTED from D:\Car Bottles Tracking\app\src\main\AndroidManifest.xml:2:1-26:12
+INJECTED from D:\Car Bottles Tracking\app\src\main\AndroidManifest.xml:2:1-26:12
+INJECTED from D:\Car Bottles Tracking\app\src\main\AndroidManifest.xml:2:1-26:12
+MERGED from [androidx.databinding:viewbinding:8.4.0] C:\Users\Haneen\.gradle\caches\transforms-4\c9f77f34538f40bc778b6a9e8ba1509c\transformed\viewbinding-8.4.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera:camera-video:1.3.4] C:\Users\Haneen\.gradle\caches\transforms-4\2fc6139cb34bf78f94f85d7c519ae57c\transformed\camera-video-1.3.4\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera:camera-view:1.3.4] C:\Users\Haneen\.gradle\caches\transforms-4\e102ebe97853027ada3f9fde8f9af49d\transformed\camera-view-1.3.4\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera:camera-lifecycle:1.3.4] C:\Users\Haneen\.gradle\caches\transforms-4\5c5fc23c96b0c7a721882670d326a74d\transformed\camera-lifecycle-1.3.4\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera:camera-camera2:1.3.4] C:\Users\Haneen\.gradle\caches\transforms-4\6707385e26404de633833610b239e1c9\transformed\camera-camera2-1.3.4\AndroidManifest.xml:17:1-36:12
+MERGED from [androidx.camera:camera-core:1.3.4] C:\Users\Haneen\.gradle\caches\transforms-4\a7a23b485a756610156dfc866c59c04e\transformed\camera-core-1.3.4\AndroidManifest.xml:17:1-36:12
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\Haneen\.gradle\caches\transforms-4\da2f304154981018e71373738c480417\transformed\material-1.12.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Haneen\.gradle\caches\transforms-4\b2509def21aec8e428efb70e91a53176\transformed\constraintlayout-2.1.4\AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\Haneen\.gradle\caches\transforms-4\a7a9d20c4bcff24d9f52121d86399932\transformed\appcompat-resources-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\Haneen\.gradle\caches\transforms-4\04a25b28b2720889e3657ee907d5d847\transformed\appcompat-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\Haneen\.gradle\caches\transforms-4\2745c5cab77c44dd08815d8d0d64c356\transformed\emoji2-views-helper-1.3.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Haneen\.gradle\caches\transforms-4\df20d5633f4ca10d5faf2c2222c075e3\transformed\emoji2-1.3.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\Haneen\.gradle\caches\transforms-4\beae98e76e3d186bd8b5fe8e10131587\transformed\viewpager2-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\Haneen\.gradle\caches\transforms-4\cae70b55e47d7d38b83fc4d00bc2368b\transformed\fragment-1.5.4\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\Haneen\.gradle\caches\transforms-4\8ea23332d96046eb9db4a1727c223d77\transformed\activity-1.8.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\Haneen\.gradle\caches\transforms-4\25f781977234969fc16da4f9cdd05ad9\transformed\drawerlayout-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\Haneen\.gradle\caches\transforms-4\822dcf2dbebeef931429735d437358ba\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\Haneen\.gradle\caches\transforms-4\c0db11c73dcf4234bf507f7d593605bc\transformed\transition-1.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\Haneen\.gradle\caches\transforms-4\d6b7875923b43a03edbe8d458c3f2f8c\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Haneen\.gradle\caches\transforms-4\20bea9af5355a7131062a865f6044d90\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Haneen\.gradle\caches\transforms-4\37b8be60cb5e4f27d858945e0819e93e\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\Haneen\.gradle\caches\transforms-4\2eb2b2347c479f77eaa92106c2237c3d\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Haneen\.gradle\caches\transforms-4\e97892077f7b08534449ccd1eb4702f8\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Haneen\.gradle\caches\transforms-4\f4f601704e7dd4c9da19b30e44f333e1\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\Haneen\.gradle\caches\transforms-4\03a38e94cf93d415e2fea564f58f9ee0\transformed\recyclerview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\Haneen\.gradle\caches\transforms-4\22aab335a9f89348e9aa4d486ccb5708\transformed\customview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.13.1] C:\Users\Haneen\.gradle\caches\transforms-4\28c889444b3345a2b1ca48d27bbad3d7\transformed\core-1.13.1\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Haneen\.gradle\caches\transforms-4\ce680cfca41011a79d2424cf2105d67a\transformed\savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\Haneen\.gradle\caches\transforms-4\dc47bc0ccdf69078fee0241b11b45cd9\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Haneen\.gradle\caches\transforms-4\3e8edbe5d7605dbfbab2d77b0ac1016c\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\Haneen\.gradle\caches\transforms-4\eb6a3edf1224927e17c5b0a6aeee9e54\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\Haneen\.gradle\caches\transforms-4\387507f0030f4da2611c3b691ff681fb\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\Haneen\.gradle\caches\transforms-4\89086e9ccb92d3cc80e5ce3f521d199e\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\Haneen\.gradle\caches\transforms-4\a2c979f8daa6ef0e8aa4d4a47b784af5\transformed\lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.13.1] C:\Users\Haneen\.gradle\caches\transforms-4\0faf2a9e1a465107f5aa6077144f917a\transformed\core-ktx-1.13.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\Haneen\.gradle\caches\transforms-4\abb75e8aad137d2adaa61ede491bae20\transformed\annotation-experimental-1.4.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.2] C:\Users\Haneen\.gradle\caches\transforms-4\4b5841633a683356ab5d486f2569715b\transformed\exifinterface-1.3.2\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\Haneen\.gradle\caches\transforms-4\3e4e787b2beb604318b1e36dffe3b4b8\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Haneen\.gradle\caches\transforms-4\a4dc6a5a9181e8468fbbecdedef6ea70\transformed\profileinstaller-1.3.1\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\Haneen\.gradle\caches\transforms-4\29795d775eccda2fe73dae1430835786\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Haneen\.gradle\caches\transforms-4\0918d6225589816a93bb2c7e84747d94\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Haneen\.gradle\caches\transforms-4\6e4e6e563f4e2c3a289451a19352b520\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Haneen\.gradle\caches\transforms-4\f1f87c316af3607be6ea04528ab7f5ed\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Haneen\.gradle\caches\transforms-4\2ef236357d10904b50ecc5d784c9da22\transformed\tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Haneen\.gradle\caches\transforms-4\590a951febd81a7445a1a27885ce8e51\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\Haneen\.gradle\caches\transforms-4\583b99cd407078fb960ac03f6af124de\transformed\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\Haneen\.gradle\caches\transforms-4\b4aab33d9fa857397fb3efc11ad6ee01\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] C:\Users\Haneen\.gradle\caches\transforms-4\ff9f0df3b7e2fda35efbeccd720ce7f4\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [org.tensorflow:tensorflow-lite-support:0.4.4] C:\Users\Haneen\.gradle\caches\transforms-4\8497805d9078861454ff4daed41ddaab\transformed\tensorflow-lite-support-0.4.4\AndroidManifest.xml:2:1-5:12
+MERGED from [org.tensorflow:tensorflow-lite:2.14.0] C:\Users\Haneen\.gradle\caches\transforms-4\bdeb3f1b2312000a24cfb13348ae60a6\transformed\tensorflow-lite-2.14.0\AndroidManifest.xml:2:1-11:12
+MERGED from [org.tensorflow:tensorflow-lite-gpu:2.14.0] C:\Users\Haneen\.gradle\caches\transforms-4\7a507ce27de21a7ed6d74181915b635b\transformed\tensorflow-lite-gpu-2.14.0\AndroidManifest.xml:2:1-11:12
+MERGED from [org.tensorflow:tensorflow-lite-support-api:0.4.4] C:\Users\Haneen\.gradle\caches\transforms-4\c1ad5ef854ba7d0c43fa3ef4d7a7f926\transformed\tensorflow-lite-support-api-0.4.4\AndroidManifest.xml:2:1-5:12
+MERGED from [org.tensorflow:tensorflow-lite-api:2.14.0] C:\Users\Haneen\.gradle\caches\transforms-4\0009b5469826dfe4e745f54751a4f86b\transformed\tensorflow-lite-api-2.14.0\AndroidManifest.xml:2:1-11:12
+MERGED from [com.google.android.odml:image:1.0.0-beta1] C:\Users\Haneen\.gradle\caches\transforms-4\2fc75477db06395a257c7ecb99e8e91d\transformed\image-1.0.0-beta1\AndroidManifest.xml:2:1-9:12
+	package
+		INJECTED from D:\Car Bottles Tracking\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from D:\Car Bottles Tracking\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from D:\Car Bottles Tracking\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from D:\Car Bottles Tracking\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.CAMERA
+ADDED from D:\Car Bottles Tracking\app\src\main\AndroidManifest.xml:4:5-65
+	android:name
+		ADDED from D:\Car Bottles Tracking\app\src\main\AndroidManifest.xml:4:22-62
+uses-feature#android.hardware.camera
+ADDED from D:\Car Bottles Tracking\app\src\main\AndroidManifest.xml:5:5-84
+	android:required
+		ADDED from D:\Car Bottles Tracking\app\src\main\AndroidManifest.xml:5:58-81
+	android:name
+		ADDED from D:\Car Bottles Tracking\app\src\main\AndroidManifest.xml:5:19-57
+application
+ADDED from D:\Car Bottles Tracking\app\src\main\AndroidManifest.xml:7:5-24:19
+INJECTED from D:\Car Bottles Tracking\app\src\main\AndroidManifest.xml:7:5-24:19
+MERGED from [androidx.camera:camera-camera2:1.3.4] C:\Users\Haneen\.gradle\caches\transforms-4\6707385e26404de633833610b239e1c9\transformed\camera-camera2-1.3.4\AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.camera:camera-camera2:1.3.4] C:\Users\Haneen\.gradle\caches\transforms-4\6707385e26404de633833610b239e1c9\transformed\camera-camera2-1.3.4\AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.camera:camera-core:1.3.4] C:\Users\Haneen\.gradle\caches\transforms-4\a7a23b485a756610156dfc866c59c04e\transformed\camera-core-1.3.4\AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.camera:camera-core:1.3.4] C:\Users\Haneen\.gradle\caches\transforms-4\a7a23b485a756610156dfc866c59c04e\transformed\camera-core-1.3.4\AndroidManifest.xml:23:5-34:19
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\Haneen\.gradle\caches\transforms-4\da2f304154981018e71373738c480417\transformed\material-1.12.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\Haneen\.gradle\caches\transforms-4\da2f304154981018e71373738c480417\transformed\material-1.12.0\AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Haneen\.gradle\caches\transforms-4\b2509def21aec8e428efb70e91a53176\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Haneen\.gradle\caches\transforms-4\b2509def21aec8e428efb70e91a53176\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Haneen\.gradle\caches\transforms-4\df20d5633f4ca10d5faf2c2222c075e3\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Haneen\.gradle\caches\transforms-4\df20d5633f4ca10d5faf2c2222c075e3\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.13.1] C:\Users\Haneen\.gradle\caches\transforms-4\28c889444b3345a2b1ca48d27bbad3d7\transformed\core-1.13.1\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.1] C:\Users\Haneen\.gradle\caches\transforms-4\28c889444b3345a2b1ca48d27bbad3d7\transformed\core-1.13.1\AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Haneen\.gradle\caches\transforms-4\3e8edbe5d7605dbfbab2d77b0ac1016c\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Haneen\.gradle\caches\transforms-4\3e8edbe5d7605dbfbab2d77b0ac1016c\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Haneen\.gradle\caches\transforms-4\a4dc6a5a9181e8468fbbecdedef6ea70\transformed\profileinstaller-1.3.1\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Haneen\.gradle\caches\transforms-4\a4dc6a5a9181e8468fbbecdedef6ea70\transformed\profileinstaller-1.3.1\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Haneen\.gradle\caches\transforms-4\6e4e6e563f4e2c3a289451a19352b520\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Haneen\.gradle\caches\transforms-4\6e4e6e563f4e2c3a289451a19352b520\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Haneen\.gradle\caches\transforms-4\f1f87c316af3607be6ea04528ab7f5ed\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Haneen\.gradle\caches\transforms-4\f1f87c316af3607be6ea04528ab7f5ed\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [org.tensorflow:tensorflow-lite:2.14.0] C:\Users\Haneen\.gradle\caches\transforms-4\bdeb3f1b2312000a24cfb13348ae60a6\transformed\tensorflow-lite-2.14.0\AndroidManifest.xml:9:5-20
+MERGED from [org.tensorflow:tensorflow-lite:2.14.0] C:\Users\Haneen\.gradle\caches\transforms-4\bdeb3f1b2312000a24cfb13348ae60a6\transformed\tensorflow-lite-2.14.0\AndroidManifest.xml:9:5-20
+MERGED from [org.tensorflow:tensorflow-lite-gpu:2.14.0] C:\Users\Haneen\.gradle\caches\transforms-4\7a507ce27de21a7ed6d74181915b635b\transformed\tensorflow-lite-gpu-2.14.0\AndroidManifest.xml:9:5-20
+MERGED from [org.tensorflow:tensorflow-lite-gpu:2.14.0] C:\Users\Haneen\.gradle\caches\transforms-4\7a507ce27de21a7ed6d74181915b635b\transformed\tensorflow-lite-gpu-2.14.0\AndroidManifest.xml:9:5-20
+MERGED from [org.tensorflow:tensorflow-lite-api:2.14.0] C:\Users\Haneen\.gradle\caches\transforms-4\0009b5469826dfe4e745f54751a4f86b\transformed\tensorflow-lite-api-2.14.0\AndroidManifest.xml:9:5-20
+MERGED from [org.tensorflow:tensorflow-lite-api:2.14.0] C:\Users\Haneen\.gradle\caches\transforms-4\0009b5469826dfe4e745f54751a4f86b\transformed\tensorflow-lite-api-2.14.0\AndroidManifest.xml:9:5-20
+MERGED from [com.google.android.odml:image:1.0.0-beta1] C:\Users\Haneen\.gradle\caches\transforms-4\2fc75477db06395a257c7ecb99e8e91d\transformed\image-1.0.0-beta1\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.odml:image:1.0.0-beta1] C:\Users\Haneen\.gradle\caches\transforms-4\2fc75477db06395a257c7ecb99e8e91d\transformed\image-1.0.0-beta1\AndroidManifest.xml:7:5-20
+	android:extractNativeLibs
+		INJECTED from D:\Car Bottles Tracking\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Haneen\.gradle\caches\transforms-4\28c889444b3345a2b1ca48d27bbad3d7\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from D:\Car Bottles Tracking\app\src\main\AndroidManifest.xml:12:9-35
+	android:label
+		ADDED from D:\Car Bottles Tracking\app\src\main\AndroidManifest.xml:10:9-41
+	android:roundIcon
+		ADDED from D:\Car Bottles Tracking\app\src\main\AndroidManifest.xml:11:9-54
+	android:icon
+		ADDED from D:\Car Bottles Tracking\app\src\main\AndroidManifest.xml:9:9-43
+	android:allowBackup
+		ADDED from D:\Car Bottles Tracking\app\src\main\AndroidManifest.xml:8:9-35
+	android:theme
+		ADDED from D:\Car Bottles Tracking\app\src\main\AndroidManifest.xml:13:9-77
+activity#com.carbottles.tracking.MainActivity
+ADDED from D:\Car Bottles Tracking\app\src\main\AndroidManifest.xml:15:9-23:20
+	android:screenOrientation
+		ADDED from D:\Car Bottles Tracking\app\src\main\AndroidManifest.xml:18:13-49
+	android:exported
+		ADDED from D:\Car Bottles Tracking\app\src\main\AndroidManifest.xml:17:13-36
+	android:name
+		ADDED from D:\Car Bottles Tracking\app\src\main\AndroidManifest.xml:16:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from D:\Car Bottles Tracking\app\src\main\AndroidManifest.xml:19:13-22:29
+action#android.intent.action.MAIN
+ADDED from D:\Car Bottles Tracking\app\src\main\AndroidManifest.xml:20:17-69
+	android:name
+		ADDED from D:\Car Bottles Tracking\app\src\main\AndroidManifest.xml:20:25-66
+category#android.intent.category.LAUNCHER
+ADDED from D:\Car Bottles Tracking\app\src\main\AndroidManifest.xml:21:17-77
+	android:name
+		ADDED from D:\Car Bottles Tracking\app\src\main\AndroidManifest.xml:21:27-74
+uses-sdk
+INJECTED from D:\Car Bottles Tracking\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from D:\Car Bottles Tracking\app\src\main\AndroidManifest.xml
+INJECTED from D:\Car Bottles Tracking\app\src\main\AndroidManifest.xml
+MERGED from [androidx.databinding:viewbinding:8.4.0] C:\Users\Haneen\.gradle\caches\transforms-4\c9f77f34538f40bc778b6a9e8ba1509c\transformed\viewbinding-8.4.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:8.4.0] C:\Users\Haneen\.gradle\caches\transforms-4\c9f77f34538f40bc778b6a9e8ba1509c\transformed\viewbinding-8.4.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-video:1.3.4] C:\Users\Haneen\.gradle\caches\transforms-4\2fc6139cb34bf78f94f85d7c519ae57c\transformed\camera-video-1.3.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-video:1.3.4] C:\Users\Haneen\.gradle\caches\transforms-4\2fc6139cb34bf78f94f85d7c519ae57c\transformed\camera-video-1.3.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-view:1.3.4] C:\Users\Haneen\.gradle\caches\transforms-4\e102ebe97853027ada3f9fde8f9af49d\transformed\camera-view-1.3.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-view:1.3.4] C:\Users\Haneen\.gradle\caches\transforms-4\e102ebe97853027ada3f9fde8f9af49d\transformed\camera-view-1.3.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-lifecycle:1.3.4] C:\Users\Haneen\.gradle\caches\transforms-4\5c5fc23c96b0c7a721882670d326a74d\transformed\camera-lifecycle-1.3.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-lifecycle:1.3.4] C:\Users\Haneen\.gradle\caches\transforms-4\5c5fc23c96b0c7a721882670d326a74d\transformed\camera-lifecycle-1.3.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-camera2:1.3.4] C:\Users\Haneen\.gradle\caches\transforms-4\6707385e26404de633833610b239e1c9\transformed\camera-camera2-1.3.4\AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-camera2:1.3.4] C:\Users\Haneen\.gradle\caches\transforms-4\6707385e26404de633833610b239e1c9\transformed\camera-camera2-1.3.4\AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-core:1.3.4] C:\Users\Haneen\.gradle\caches\transforms-4\a7a23b485a756610156dfc866c59c04e\transformed\camera-core-1.3.4\AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-core:1.3.4] C:\Users\Haneen\.gradle\caches\transforms-4\a7a23b485a756610156dfc866c59c04e\transformed\camera-core-1.3.4\AndroidManifest.xml:21:5-44
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\Haneen\.gradle\caches\transforms-4\da2f304154981018e71373738c480417\transformed\material-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\Haneen\.gradle\caches\transforms-4\da2f304154981018e71373738c480417\transformed\material-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Haneen\.gradle\caches\transforms-4\b2509def21aec8e428efb70e91a53176\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Haneen\.gradle\caches\transforms-4\b2509def21aec8e428efb70e91a53176\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\Haneen\.gradle\caches\transforms-4\a7a9d20c4bcff24d9f52121d86399932\transformed\appcompat-resources-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\Haneen\.gradle\caches\transforms-4\a7a9d20c4bcff24d9f52121d86399932\transformed\appcompat-resources-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\Haneen\.gradle\caches\transforms-4\04a25b28b2720889e3657ee907d5d847\transformed\appcompat-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\Haneen\.gradle\caches\transforms-4\04a25b28b2720889e3657ee907d5d847\transformed\appcompat-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\Haneen\.gradle\caches\transforms-4\2745c5cab77c44dd08815d8d0d64c356\transformed\emoji2-views-helper-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\Haneen\.gradle\caches\transforms-4\2745c5cab77c44dd08815d8d0d64c356\transformed\emoji2-views-helper-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Haneen\.gradle\caches\transforms-4\df20d5633f4ca10d5faf2c2222c075e3\transformed\emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Haneen\.gradle\caches\transforms-4\df20d5633f4ca10d5faf2c2222c075e3\transformed\emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\Haneen\.gradle\caches\transforms-4\beae98e76e3d186bd8b5fe8e10131587\transformed\viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\Haneen\.gradle\caches\transforms-4\beae98e76e3d186bd8b5fe8e10131587\transformed\viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\Haneen\.gradle\caches\transforms-4\cae70b55e47d7d38b83fc4d00bc2368b\transformed\fragment-1.5.4\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\Haneen\.gradle\caches\transforms-4\cae70b55e47d7d38b83fc4d00bc2368b\transformed\fragment-1.5.4\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\Haneen\.gradle\caches\transforms-4\8ea23332d96046eb9db4a1727c223d77\transformed\activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\Haneen\.gradle\caches\transforms-4\8ea23332d96046eb9db4a1727c223d77\transformed\activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\Haneen\.gradle\caches\transforms-4\25f781977234969fc16da4f9cdd05ad9\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\Haneen\.gradle\caches\transforms-4\25f781977234969fc16da4f9cdd05ad9\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\Haneen\.gradle\caches\transforms-4\822dcf2dbebeef931429735d437358ba\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\Haneen\.gradle\caches\transforms-4\822dcf2dbebeef931429735d437358ba\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\Haneen\.gradle\caches\transforms-4\c0db11c73dcf4234bf507f7d593605bc\transformed\transition-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\Haneen\.gradle\caches\transforms-4\c0db11c73dcf4234bf507f7d593605bc\transformed\transition-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\Haneen\.gradle\caches\transforms-4\d6b7875923b43a03edbe8d458c3f2f8c\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\Haneen\.gradle\caches\transforms-4\d6b7875923b43a03edbe8d458c3f2f8c\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Haneen\.gradle\caches\transforms-4\20bea9af5355a7131062a865f6044d90\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Haneen\.gradle\caches\transforms-4\20bea9af5355a7131062a865f6044d90\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Haneen\.gradle\caches\transforms-4\37b8be60cb5e4f27d858945e0819e93e\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Haneen\.gradle\caches\transforms-4\37b8be60cb5e4f27d858945e0819e93e\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\Haneen\.gradle\caches\transforms-4\2eb2b2347c479f77eaa92106c2237c3d\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\Haneen\.gradle\caches\transforms-4\2eb2b2347c479f77eaa92106c2237c3d\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Haneen\.gradle\caches\transforms-4\e97892077f7b08534449ccd1eb4702f8\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Haneen\.gradle\caches\transforms-4\e97892077f7b08534449ccd1eb4702f8\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Haneen\.gradle\caches\transforms-4\f4f601704e7dd4c9da19b30e44f333e1\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Haneen\.gradle\caches\transforms-4\f4f601704e7dd4c9da19b30e44f333e1\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\Haneen\.gradle\caches\transforms-4\03a38e94cf93d415e2fea564f58f9ee0\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\Haneen\.gradle\caches\transforms-4\03a38e94cf93d415e2fea564f58f9ee0\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\Haneen\.gradle\caches\transforms-4\22aab335a9f89348e9aa4d486ccb5708\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\Haneen\.gradle\caches\transforms-4\22aab335a9f89348e9aa4d486ccb5708\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.13.1] C:\Users\Haneen\.gradle\caches\transforms-4\28c889444b3345a2b1ca48d27bbad3d7\transformed\core-1.13.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] C:\Users\Haneen\.gradle\caches\transforms-4\28c889444b3345a2b1ca48d27bbad3d7\transformed\core-1.13.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Haneen\.gradle\caches\transforms-4\ce680cfca41011a79d2424cf2105d67a\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Haneen\.gradle\caches\transforms-4\ce680cfca41011a79d2424cf2105d67a\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\Haneen\.gradle\caches\transforms-4\dc47bc0ccdf69078fee0241b11b45cd9\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\Haneen\.gradle\caches\transforms-4\dc47bc0ccdf69078fee0241b11b45cd9\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Haneen\.gradle\caches\transforms-4\3e8edbe5d7605dbfbab2d77b0ac1016c\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Haneen\.gradle\caches\transforms-4\3e8edbe5d7605dbfbab2d77b0ac1016c\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\Haneen\.gradle\caches\transforms-4\eb6a3edf1224927e17c5b0a6aeee9e54\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\Haneen\.gradle\caches\transforms-4\eb6a3edf1224927e17c5b0a6aeee9e54\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\Haneen\.gradle\caches\transforms-4\387507f0030f4da2611c3b691ff681fb\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\Haneen\.gradle\caches\transforms-4\387507f0030f4da2611c3b691ff681fb\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\Haneen\.gradle\caches\transforms-4\89086e9ccb92d3cc80e5ce3f521d199e\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\Haneen\.gradle\caches\transforms-4\89086e9ccb92d3cc80e5ce3f521d199e\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\Haneen\.gradle\caches\transforms-4\a2c979f8daa6ef0e8aa4d4a47b784af5\transformed\lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\Haneen\.gradle\caches\transforms-4\a2c979f8daa6ef0e8aa4d4a47b784af5\transformed\lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] C:\Users\Haneen\.gradle\caches\transforms-4\0faf2a9e1a465107f5aa6077144f917a\transformed\core-ktx-1.13.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] C:\Users\Haneen\.gradle\caches\transforms-4\0faf2a9e1a465107f5aa6077144f917a\transformed\core-ktx-1.13.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\Haneen\.gradle\caches\transforms-4\abb75e8aad137d2adaa61ede491bae20\transformed\annotation-experimental-1.4.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\Haneen\.gradle\caches\transforms-4\abb75e8aad137d2adaa61ede491bae20\transformed\annotation-experimental-1.4.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.exifinterface:exifinterface:1.3.2] C:\Users\Haneen\.gradle\caches\transforms-4\4b5841633a683356ab5d486f2569715b\transformed\exifinterface-1.3.2\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.2] C:\Users\Haneen\.gradle\caches\transforms-4\4b5841633a683356ab5d486f2569715b\transformed\exifinterface-1.3.2\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\Haneen\.gradle\caches\transforms-4\3e4e787b2beb604318b1e36dffe3b4b8\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\Haneen\.gradle\caches\transforms-4\3e4e787b2beb604318b1e36dffe3b4b8\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Haneen\.gradle\caches\transforms-4\a4dc6a5a9181e8468fbbecdedef6ea70\transformed\profileinstaller-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Haneen\.gradle\caches\transforms-4\a4dc6a5a9181e8468fbbecdedef6ea70\transformed\profileinstaller-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\Haneen\.gradle\caches\transforms-4\29795d775eccda2fe73dae1430835786\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\Haneen\.gradle\caches\transforms-4\29795d775eccda2fe73dae1430835786\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Haneen\.gradle\caches\transforms-4\0918d6225589816a93bb2c7e84747d94\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Haneen\.gradle\caches\transforms-4\0918d6225589816a93bb2c7e84747d94\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Haneen\.gradle\caches\transforms-4\6e4e6e563f4e2c3a289451a19352b520\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Haneen\.gradle\caches\transforms-4\6e4e6e563f4e2c3a289451a19352b520\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Haneen\.gradle\caches\transforms-4\f1f87c316af3607be6ea04528ab7f5ed\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Haneen\.gradle\caches\transforms-4\f1f87c316af3607be6ea04528ab7f5ed\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Haneen\.gradle\caches\transforms-4\2ef236357d10904b50ecc5d784c9da22\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Haneen\.gradle\caches\transforms-4\2ef236357d10904b50ecc5d784c9da22\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Haneen\.gradle\caches\transforms-4\590a951febd81a7445a1a27885ce8e51\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Haneen\.gradle\caches\transforms-4\590a951febd81a7445a1a27885ce8e51\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\Haneen\.gradle\caches\transforms-4\583b99cd407078fb960ac03f6af124de\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\Haneen\.gradle\caches\transforms-4\583b99cd407078fb960ac03f6af124de\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\Haneen\.gradle\caches\transforms-4\b4aab33d9fa857397fb3efc11ad6ee01\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\Haneen\.gradle\caches\transforms-4\b4aab33d9fa857397fb3efc11ad6ee01\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\Haneen\.gradle\caches\transforms-4\ff9f0df3b7e2fda35efbeccd720ce7f4\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\Haneen\.gradle\caches\transforms-4\ff9f0df3b7e2fda35efbeccd720ce7f4\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [org.tensorflow:tensorflow-lite-support:0.4.4] C:\Users\Haneen\.gradle\caches\transforms-4\8497805d9078861454ff4daed41ddaab\transformed\tensorflow-lite-support-0.4.4\AndroidManifest.xml:4:3-71
+MERGED from [org.tensorflow:tensorflow-lite-support:0.4.4] C:\Users\Haneen\.gradle\caches\transforms-4\8497805d9078861454ff4daed41ddaab\transformed\tensorflow-lite-support-0.4.4\AndroidManifest.xml:4:3-71
+MERGED from [org.tensorflow:tensorflow-lite:2.14.0] C:\Users\Haneen\.gradle\caches\transforms-4\bdeb3f1b2312000a24cfb13348ae60a6\transformed\tensorflow-lite-2.14.0\AndroidManifest.xml:6:5-7:38
+MERGED from [org.tensorflow:tensorflow-lite:2.14.0] C:\Users\Haneen\.gradle\caches\transforms-4\bdeb3f1b2312000a24cfb13348ae60a6\transformed\tensorflow-lite-2.14.0\AndroidManifest.xml:6:5-7:38
+MERGED from [org.tensorflow:tensorflow-lite-gpu:2.14.0] C:\Users\Haneen\.gradle\caches\transforms-4\7a507ce27de21a7ed6d74181915b635b\transformed\tensorflow-lite-gpu-2.14.0\AndroidManifest.xml:6:5-7:38
+MERGED from [org.tensorflow:tensorflow-lite-gpu:2.14.0] C:\Users\Haneen\.gradle\caches\transforms-4\7a507ce27de21a7ed6d74181915b635b\transformed\tensorflow-lite-gpu-2.14.0\AndroidManifest.xml:6:5-7:38
+MERGED from [org.tensorflow:tensorflow-lite-support-api:0.4.4] C:\Users\Haneen\.gradle\caches\transforms-4\c1ad5ef854ba7d0c43fa3ef4d7a7f926\transformed\tensorflow-lite-support-api-0.4.4\AndroidManifest.xml:4:3-71
+MERGED from [org.tensorflow:tensorflow-lite-support-api:0.4.4] C:\Users\Haneen\.gradle\caches\transforms-4\c1ad5ef854ba7d0c43fa3ef4d7a7f926\transformed\tensorflow-lite-support-api-0.4.4\AndroidManifest.xml:4:3-71
+MERGED from [org.tensorflow:tensorflow-lite-api:2.14.0] C:\Users\Haneen\.gradle\caches\transforms-4\0009b5469826dfe4e745f54751a4f86b\transformed\tensorflow-lite-api-2.14.0\AndroidManifest.xml:6:5-7:38
+MERGED from [org.tensorflow:tensorflow-lite-api:2.14.0] C:\Users\Haneen\.gradle\caches\transforms-4\0009b5469826dfe4e745f54751a4f86b\transformed\tensorflow-lite-api-2.14.0\AndroidManifest.xml:6:5-7:38
+MERGED from [com.google.android.odml:image:1.0.0-beta1] C:\Users\Haneen\.gradle\caches\transforms-4\2fc75477db06395a257c7ecb99e8e91d\transformed\image-1.0.0-beta1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.odml:image:1.0.0-beta1] C:\Users\Haneen\.gradle\caches\transforms-4\2fc75477db06395a257c7ecb99e8e91d\transformed\image-1.0.0-beta1\AndroidManifest.xml:5:5-44
+	android:targetSdkVersion
+		INJECTED from D:\Car Bottles Tracking\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from D:\Car Bottles Tracking\app\src\main\AndroidManifest.xml
+service#androidx.camera.core.impl.MetadataHolderService
+ADDED from [androidx.camera:camera-camera2:1.3.4] C:\Users\Haneen\.gradle\caches\transforms-4\6707385e26404de633833610b239e1c9\transformed\camera-camera2-1.3.4\AndroidManifest.xml:24:9-33:19
+MERGED from [androidx.camera:camera-core:1.3.4] C:\Users\Haneen\.gradle\caches\transforms-4\a7a23b485a756610156dfc866c59c04e\transformed\camera-core-1.3.4\AndroidManifest.xml:29:9-33:78
+MERGED from [androidx.camera:camera-core:1.3.4] C:\Users\Haneen\.gradle\caches\transforms-4\a7a23b485a756610156dfc866c59c04e\transformed\camera-core-1.3.4\AndroidManifest.xml:29:9-33:78
+	tools:node
+		ADDED from [androidx.camera:camera-camera2:1.3.4] C:\Users\Haneen\.gradle\caches\transforms-4\6707385e26404de633833610b239e1c9\transformed\camera-camera2-1.3.4\AndroidManifest.xml:29:13-31
+	android:enabled
+		ADDED from [androidx.camera:camera-camera2:1.3.4] C:\Users\Haneen\.gradle\caches\transforms-4\6707385e26404de633833610b239e1c9\transformed\camera-camera2-1.3.4\AndroidManifest.xml:26:13-36
+	android:exported
+		ADDED from [androidx.camera:camera-camera2:1.3.4] C:\Users\Haneen\.gradle\caches\transforms-4\6707385e26404de633833610b239e1c9\transformed\camera-camera2-1.3.4\AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.camera:camera-camera2:1.3.4] C:\Users\Haneen\.gradle\caches\transforms-4\6707385e26404de633833610b239e1c9\transformed\camera-camera2-1.3.4\AndroidManifest.xml:28:13-75
+	android:name
+		ADDED from [androidx.camera:camera-camera2:1.3.4] C:\Users\Haneen\.gradle\caches\transforms-4\6707385e26404de633833610b239e1c9\transformed\camera-camera2-1.3.4\AndroidManifest.xml:25:13-75
+meta-data#androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER
+ADDED from [androidx.camera:camera-camera2:1.3.4] C:\Users\Haneen\.gradle\caches\transforms-4\6707385e26404de633833610b239e1c9\transformed\camera-camera2-1.3.4\AndroidManifest.xml:30:13-32:89
+	android:value
+		ADDED from [androidx.camera:camera-camera2:1.3.4] C:\Users\Haneen\.gradle\caches\transforms-4\6707385e26404de633833610b239e1c9\transformed\camera-camera2-1.3.4\AndroidManifest.xml:32:17-86
+	android:name
+		ADDED from [androidx.camera:camera-camera2:1.3.4] C:\Users\Haneen\.gradle\caches\transforms-4\6707385e26404de633833610b239e1c9\transformed\camera-camera2-1.3.4\AndroidManifest.xml:31:17-103
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Haneen\.gradle\caches\transforms-4\df20d5633f4ca10d5faf2c2222c075e3\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Haneen\.gradle\caches\transforms-4\3e8edbe5d7605dbfbab2d77b0ac1016c\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Haneen\.gradle\caches\transforms-4\3e8edbe5d7605dbfbab2d77b0ac1016c\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Haneen\.gradle\caches\transforms-4\a4dc6a5a9181e8468fbbecdedef6ea70\transformed\profileinstaller-1.3.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Haneen\.gradle\caches\transforms-4\a4dc6a5a9181e8468fbbecdedef6ea70\transformed\profileinstaller-1.3.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Haneen\.gradle\caches\transforms-4\f1f87c316af3607be6ea04528ab7f5ed\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Haneen\.gradle\caches\transforms-4\f1f87c316af3607be6ea04528ab7f5ed\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Haneen\.gradle\caches\transforms-4\df20d5633f4ca10d5faf2c2222c075e3\transformed\emoji2-1.3.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Haneen\.gradle\caches\transforms-4\df20d5633f4ca10d5faf2c2222c075e3\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Haneen\.gradle\caches\transforms-4\df20d5633f4ca10d5faf2c2222c075e3\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Haneen\.gradle\caches\transforms-4\df20d5633f4ca10d5faf2c2222c075e3\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Haneen\.gradle\caches\transforms-4\df20d5633f4ca10d5faf2c2222c075e3\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Haneen\.gradle\caches\transforms-4\df20d5633f4ca10d5faf2c2222c075e3\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Haneen\.gradle\caches\transforms-4\df20d5633f4ca10d5faf2c2222c075e3\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\Haneen\.gradle\caches\transforms-4\28c889444b3345a2b1ca48d27bbad3d7\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Haneen\.gradle\caches\transforms-4\28c889444b3345a2b1ca48d27bbad3d7\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Haneen\.gradle\caches\transforms-4\28c889444b3345a2b1ca48d27bbad3d7\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+permission#com.carbottles.tracking.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\Haneen\.gradle\caches\transforms-4\28c889444b3345a2b1ca48d27bbad3d7\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Haneen\.gradle\caches\transforms-4\28c889444b3345a2b1ca48d27bbad3d7\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Haneen\.gradle\caches\transforms-4\28c889444b3345a2b1ca48d27bbad3d7\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\Haneen\.gradle\caches\transforms-4\28c889444b3345a2b1ca48d27bbad3d7\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Haneen\.gradle\caches\transforms-4\28c889444b3345a2b1ca48d27bbad3d7\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+uses-permission#com.carbottles.tracking.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\Haneen\.gradle\caches\transforms-4\28c889444b3345a2b1ca48d27bbad3d7\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Haneen\.gradle\caches\transforms-4\28c889444b3345a2b1ca48d27bbad3d7\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Haneen\.gradle\caches\transforms-4\3e8edbe5d7605dbfbab2d77b0ac1016c\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Haneen\.gradle\caches\transforms-4\3e8edbe5d7605dbfbab2d77b0ac1016c\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Haneen\.gradle\caches\transforms-4\3e8edbe5d7605dbfbab2d77b0ac1016c\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Haneen\.gradle\caches\transforms-4\a4dc6a5a9181e8468fbbecdedef6ea70\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Haneen\.gradle\caches\transforms-4\a4dc6a5a9181e8468fbbecdedef6ea70\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Haneen\.gradle\caches\transforms-4\a4dc6a5a9181e8468fbbecdedef6ea70\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Haneen\.gradle\caches\transforms-4\a4dc6a5a9181e8468fbbecdedef6ea70\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Haneen\.gradle\caches\transforms-4\a4dc6a5a9181e8468fbbecdedef6ea70\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Haneen\.gradle\caches\transforms-4\a4dc6a5a9181e8468fbbecdedef6ea70\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Haneen\.gradle\caches\transforms-4\a4dc6a5a9181e8468fbbecdedef6ea70\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Haneen\.gradle\caches\transforms-4\a4dc6a5a9181e8468fbbecdedef6ea70\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Haneen\.gradle\caches\transforms-4\a4dc6a5a9181e8468fbbecdedef6ea70\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Haneen\.gradle\caches\transforms-4\a4dc6a5a9181e8468fbbecdedef6ea70\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Haneen\.gradle\caches\transforms-4\a4dc6a5a9181e8468fbbecdedef6ea70\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Haneen\.gradle\caches\transforms-4\a4dc6a5a9181e8468fbbecdedef6ea70\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Haneen\.gradle\caches\transforms-4\a4dc6a5a9181e8468fbbecdedef6ea70\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Haneen\.gradle\caches\transforms-4\a4dc6a5a9181e8468fbbecdedef6ea70\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Haneen\.gradle\caches\transforms-4\a4dc6a5a9181e8468fbbecdedef6ea70\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Haneen\.gradle\caches\transforms-4\a4dc6a5a9181e8468fbbecdedef6ea70\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Haneen\.gradle\caches\transforms-4\a4dc6a5a9181e8468fbbecdedef6ea70\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Haneen\.gradle\caches\transforms-4\a4dc6a5a9181e8468fbbecdedef6ea70\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Haneen\.gradle\caches\transforms-4\a4dc6a5a9181e8468fbbecdedef6ea70\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Haneen\.gradle\caches\transforms-4\a4dc6a5a9181e8468fbbecdedef6ea70\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Haneen\.gradle\caches\transforms-4\a4dc6a5a9181e8468fbbecdedef6ea70\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
